@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="system-ui, sans-serif">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061206"/><stop offset="1" stop-color="#0c2410"/></linearGradient></defs>
+<rect width="880" height="420" fill="url(#fundo)"/>
+<text x="70" y="44" fill="#f2fbe4" font-size="24" font-weight="700">Do que é feita a glicose (C6H12O6)</text>
+<text x="70" y="68" fill="#a7c49a" font-size="14">massa molar 180,2 g/mol · percentual de cada elemento na massa</text>
+<rect x="70.00" y="130" width="51.67" height="74" rx="10" fill="#e7e5e4"/>
+<text x="95.83" y="176" fill="#122b02" font-size="20" font-weight="800" text-anchor="middle">H 6,7%</text>
+<rect x="121.67" y="130" width="308.00" height="74" rx="10" fill="#a3e635"/>
+<text x="275.67" y="176" fill="#122b02" font-size="20" font-weight="800" text-anchor="middle">C 40,0%</text>
+<rect x="429.67" y="130" width="410.26" height="74" rx="10" fill="#f87171"/>
+<text x="634.80" y="176" fill="#122b02" font-size="20" font-weight="800" text-anchor="middle">O 53,3%</text>
+<circle cx="80" cy="256" r="9" fill="#e7e5e4"/>
+<text x="102" y="262" fill="#f2fbe4" font-size="16">hidrogênio — 12 átomos × 1,008 g/mol</text>
+<circle cx="80" cy="294" r="9" fill="#a3e635"/>
+<text x="102" y="300" fill="#f2fbe4" font-size="16">carbono — 6 átomos × 12,011 g/mol</text>
+<circle cx="80" cy="332" r="9" fill="#f87171"/>
+<text x="102" y="338" fill="#f2fbe4" font-size="16">oxigênio — 6 átomos × 15,999 g/mol</text>
+</svg>
